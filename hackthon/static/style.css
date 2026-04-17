@@ -1,0 +1,153 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+h1, h2 {
+    margin-bottom: 20px;
+}
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.apply {
+    background-color: #00c9a7;
+}
+
+.admin {
+    background-color: #ff6b6b;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+.form-container {
+    background: white;
+    color: black;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    margin: 80px auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    resize: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #667eea;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+.status {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.pending {
+    background: orange;
+    color: white;
+}
+
+.approved {
+    background: green;
+    color: white;
+}
+
+.rejected {
+    background: red;
+    color: white;
+}
+a {
+    text-decoration: none;
+}
+
+.approve {
+    background: green;
+    padding: 6px 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+.reject {
+    background: red;
+    padding: 6px 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+.delete {
+    background: gray;
+    padding: 6px 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+.approve:hover,
+.reject:hover,
+.delete:hover {
+    opacity: 0.8;
+}
+.back {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    color: white;
+}
